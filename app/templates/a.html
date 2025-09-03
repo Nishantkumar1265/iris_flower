@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IRIS ML Project</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS for additional styling -->
+    <style>
+      body {
+        background-color: #f0f0f0; /* Light gray background */
+        padding: 20px;
+      }
+      .form-table {
+        background-color: cyan; /* Cyan background for table */
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Box shadow for slight depth */
+      }
+      .animated {
+        animation: fadeInUp 1s; /* Animation effect */
+      }
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="row justify-content-center">
+        <img
+          src="https://cdn-images-1.medium.com/max/1600/1*7bnLKsChXq94QjtAiRn40w.png"
+          style="width: 50%"
+        />
+        <div class="col-lg-6">
+          <div class="card mt-4 animated">
+            <div class="card-body">
+              <h1 class="text-center mb-4">IRIS ML Project</h1>
+              <form action="/rec" method="POST">
+                <table class="form-table" width="100%">
+                  <tr>
+                    <td>Sepal Length</td>
+                    <td>
+                      <input type="text" class="form-control" name="spl" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Sepal Width</td>
+                    <td>
+                      <input type="text" class="form-control" name="spw" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Petal Length</td>
+                    <td>
+                      <input type="text" class="form-control" name="ptl" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Petal Width</td>
+                    <td>
+                      <input type="text" class="form-control" name="ptw" />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2" align="center">
+                      <input
+                        type="submit"
+                        class="btn btn-primary btn-block"
+                        value="Predict type of flower"
+                      />
+                    </td>
+                  </tr>
+                </table>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional: jQuery and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  </body>
+</html>
